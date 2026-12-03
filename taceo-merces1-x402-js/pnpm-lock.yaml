@@ -212,8 +212,8 @@ importers:
   .:
     dependencies:
       '@taceo/merces1-client':
-        specifier: ^1.0.1
-        version: 1.0.1(bufferutil@4.2.0)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.6.7)
+        specifier: ^1.0.2
+        version: 1.0.2(bufferutil@4.2.0)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.6.7)
       '@types/snarkjs':
         specifier: ^0.7.9
         version: 0.7.9
@@ -701,8 +701,9 @@ packages:
       viem:
         optional: true
 
-  '@taceo/merces1-client@1.0.1':
-    resolution: {integrity: sha512-IAuIHfJv2e4SjKVLSIko0lcpeji0QeOKGK/XN1TqZClohdwhArVEXJ4oIMWfFreSL/CmNxj7sddwXdWXSaIwSA==}
+  '@taceo/merces1-client@1.0.2':
+    resolution: {integrity: sha512-auMy1ic8uFImYKJT7C14wVAWPFOSS3srBTbZLLd3nfb1GxYedR/59Sygwz9a2Y78+Jrhulk/et+DttlpOzPqRA==}
+    engines: {node: '>=22'}
 
   '@taceo/poseidon2@0.2.1':
     resolution: {integrity: sha512-Q3tikVvVXkqknsMY6ULWzxLwCiqzamahPPooEAdmCMkYZ1W/ZQMzYX/Qyt5iBf7kKEJo03k5bwrNA088QztVVQ==}
@@ -2063,7 +2064,7 @@ snapshots:
     optionalDependencies:
       viem: 2.58.8(bufferutil@4.2.0)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.6.7)
 
-  '@taceo/merces1-client@1.0.1(bufferutil@4.2.0)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.6.7)':
+  '@taceo/merces1-client@1.0.2(bufferutil@4.2.0)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.6.7)':
     dependencies:
       '@noble/curves': 2.4.0
       '@noble/hashes': 2.4.0

@@ -6,6 +6,7 @@ allowBuilds:
 minimumReleaseAgeExclude:
   - decode-uri-component@0.4.3
   - qs@6.15.4
+  - '@taceo/merces1-client@1.0.2'
 overrides:
   bfj: ^9.1.3
   ws@^8: ^8.23.0
