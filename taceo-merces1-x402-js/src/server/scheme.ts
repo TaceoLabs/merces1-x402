@@ -5,6 +5,7 @@ import {
   Price,
   SchemeNetworkServer,
 } from '@x402/core/types';
+import { SDK_DEFAULT_ASSET_TRANSFER_METHOD } from '@x402/core/server';
 import { ConfidentialExtra } from '../types';
 
 /**
@@ -15,6 +16,14 @@ import { ConfidentialExtra } from '../types';
  */
 export class ConfidentialEvmScheme implements SchemeNetworkServer {
   readonly scheme = 'confidential';
+
+  /** The confidential scheme has no on-wire asset transfer method. */
+  readonly defaultAssetTransferMethod = SDK_DEFAULT_ASSET_TRANSFER_METHOD;
+
+  /** Verify before the resource handler runs, settle after it completes. */
+  readonly paymentFlows = {
+    [SDK_DEFAULT_ASSET_TRANSFER_METHOD]: { supported: ['authorization'], default: 'authorization' },
+  } as const;
 
   constructor(private readonly config: ConfidentialServerSchemeConfig) {}
 

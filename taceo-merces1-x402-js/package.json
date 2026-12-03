@@ -72,8 +72,8 @@
     "@eslint/js": "^9.39.5",
     "@types/express": "^5.0.6",
     "@types/node": "^22.20.7",
-    "@x402/express": "2.21.0",
-    "@x402/fetch": "2.21.0",
+    "@x402/express": "2.33.0",
+    "@x402/fetch": "2.33.0",
     "eslint": "^9.39.5",
     "express": "^4.22.3",
     "globals": "^15.15.0",
@@ -86,8 +86,8 @@
   "dependencies": {
     "@taceo/merces1-client": "^1.0.1",
     "@types/snarkjs": "^0.7.9",
-    "@x402/core": "2.21.0",
-    "@x402/evm": "2.21.0",
+    "@x402/core": "2.33.0",
+    "@x402/evm": "2.33.0",
     "snarkjs": "^0.7.6",
     "viem": "^2.58.8"
   }

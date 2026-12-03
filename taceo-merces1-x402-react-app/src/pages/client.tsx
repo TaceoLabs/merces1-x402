@@ -104,6 +104,8 @@ export default function ClientPage() {
       const client = new x402Client();
       // eslint-disable-next-line @typescript-eslint/no-explicit-any
       client.register('eip155:*', new ConfidentialEvmScheme(signer as any));
+      // The confidential token is not one of x402's default assets, so it has to be allowed explicitly
+      client.setSpendControls({ allowedAssets: true });
       const fetchWithPayment = wrapFetchWithPayment(fetch, client);
       const headers: Record<string, string> = {};
       if (priceTier) headers['x-price-tier'] = priceTier;
