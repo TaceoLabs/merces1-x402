@@ -1,6 +1,6 @@
 {
   "name": "@taceo/confidential-x402",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "description": "Confidential x402 scheme by TACEO",
   "license": "MIT",
   "repository": {
@@ -84,7 +84,7 @@
     "typescript-eslint": "^8.74.0"
   },
   "dependencies": {
-    "@taceo/merces1-client": "^1.0.1",
+    "@taceo/merces1-client": "^1.0.2",
     "@types/snarkjs": "^0.7.9",
     "@x402/core": "2.33.0",
     "@x402/evm": "2.33.0",
