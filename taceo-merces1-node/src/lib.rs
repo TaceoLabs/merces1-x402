@@ -84,6 +84,7 @@ pub async fn start(
         party_id: config.party_id,
         bind_addr: config.mpc_bind_addr,
         node_addrs: config.node_addrs.clone(),
+        tls: None,
         init_session_timeout: Some(config.mpc_net_init_session_timeout),
         timeout: Some(config.mpc_net_timeout),
         flush_timeout: Some(config.mpc_net_timeout),
