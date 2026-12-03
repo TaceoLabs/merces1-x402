@@ -76,17 +76,18 @@ ignore = [
   # { crate = "a-crate-that-is-yanked@0.1.1", reason = "you can specify why you are ignoring the yanked crate" },
   { id = "RUSTSEC-2024-0436", reason = "Paste crate is unmaintained, but arkworks is still using it." },
   { id = "RUSTSEC-2024-0388", reason = "derivative crate is unmaintained, but arkworks is still using it." },
-  { id = "RUSTSEC-2025-0055", reason = "ark-relations is using v0.2 of tracing-subscriber still, we do not use this functionality so it is not exploitable." },
   { id = "RUSTSEC-2025-0141", reason = "Bincode is unmaintained, noir is using it still." },
   { id = "RUSTSEC-2022-0081", reason = "json is unmaintained, noir is using it still." },
   { id = "RUSTSEC-2021-0139", reason = "ansi_term is unmaintained, noir is using it still." },
   { id = "RUSTSEC-2023-0089", reason = "atomic-polyfill is unmaintained, circom-witness-rs is using it still." },
-  { id = "RUSTSEC-2026-0097", reason = "can't upgrade due to transative deps. Doesn't affect us because we don't enable the log feature" },
   { id = "RUSTSEC-2026-0194", reason = "ignore vulnerability in quick-xml, locked by swanky/ocelot, not used at runtime" },
   { id = "RUSTSEC-2026-0195", reason = "ignore vulnerability in quick-xml, locked by swanky/ocelot, not used at runtime" },
-  { id = "RUSTSEC-2026-0253", reason = "ignore potential use-after-free if unwinding panics enabled (on by default) in lru@0.16.4, locked by x402-chain-eip155, update when possible" },
   { id = "RUSTSEC-2026-0374", reason = "basic-toml is unmaintained, but askama_derive is still using it" },
   { id = "RUSTSEC-2026-0387", reason = "vulnerability in crypto-bigint, locked by alloy. Update when possible" },
+  { id = "RUSTSEC-2026-0441", reason = "pin-utils is unmaintained, but alloy-provider is still using it via wasmtimer" },
+  { id = "RUSTSEC-2026-0542", reason = "humantime is unmaintained, but we, mpc-net and taceo-nodes-common still use it, no maintained replacement yet" },
+  { id = "RUSTSEC-2026-0543", reason = "chrono is unmaintained, but we, sqlx and telemetry-batteries still use it, no maintained replacement yet" },
+  { id = "RUSTSEC-2026-0620", reason = "curve25519-dalek 4.1.3 is locked by swanky (ocelot/scuttlebutt), the AVX-512 backend is only used when compiled with nightly and we build with stable" },
 ]
 # If this is true, then cargo deny will use the git executable to fetch advisory database.
 # If this is false, then it uses a built-in git library.
