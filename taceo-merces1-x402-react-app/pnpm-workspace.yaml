@@ -1,4 +1,5 @@
 allowBuilds:
+  '@reown/appkit': false
   bufferutil: true
   keccak: true
   unrs-resolver: true
