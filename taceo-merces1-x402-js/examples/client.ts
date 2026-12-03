@@ -10,6 +10,8 @@ async function main(): Promise<void> {
 
   const client = new x402Client();
   client.register('eip155:*', new ConfidentialEvmScheme(signer));
+  // The confidential token is not one of x402's default assets, so it has to be allowed explicitly
+  client.setSpendControls({ allowedAssets: true });
 
   const fetchWithPayment = wrapFetchWithPayment(fetch, client);
 
