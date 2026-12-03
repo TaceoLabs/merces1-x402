@@ -46,10 +46,9 @@ impl Groth16Material {
         &self,
         inputs: BTreeMap<String, Rep3VmType<ark_bn254::Fr>>,
         traces: Vec<ComponentAcceleratorOutput<Rep3VmType<ark_bn254::Fr>>>,
-        net0: &N,
-        net1: &N,
+        net: &N,
     ) -> eyre::Result<Rep3SharedWitness<ark_bn254::Fr>> {
-        let rep3_vm = Rep3WitnessExtension::new(net0, net1, &self.circuit, VMConfig::default())
+        let rep3_vm = Rep3WitnessExtension::new(net, &self.circuit, VMConfig::default())
             .context("while constructing MPC VM")?;
 
         let mut traces = Some(traces);
@@ -65,15 +64,13 @@ impl Groth16Material {
     pub fn prove<N: Network>(
         &self,
         witness: Rep3SharedWitness<ark_bn254::Fr>,
-        net0: &N,
-        net1: &N,
+        net: &N,
     ) -> eyre::Result<(Proof<Bn254>, Vec<ark_bn254::Fr>)> {
         let public_input = witness.public_inputs[1..].to_vec(); // Skip the constant 1
 
         let start = Instant::now();
         let proof = Rep3CoGroth16::prove::<N, CircomReduction>(
-            net0,
-            net1,
+            net,
             &self.proof_schema.pk,
             &self.proof_schema.matrices,
             witness,
@@ -89,10 +86,9 @@ impl Groth16Material {
         &self,
         inputs: BTreeMap<String, Rep3VmType<ark_bn254::Fr>>,
         traces: Vec<ComponentAcceleratorOutput<Rep3VmType<ark_bn254::Fr>>>,
-        net0: &N,
-        net1: &N,
+        net: &N,
     ) -> eyre::Result<(Proof<Bn254>, Vec<ark_bn254::Fr>)> {
-        let witness = self.trace_to_witness(inputs, traces, net0, net1)?;
-        self.prove(witness, net0, net1)
+        let witness = self.trace_to_witness(inputs, traces, net)?;
+        self.prove(witness, net)
     }
 }

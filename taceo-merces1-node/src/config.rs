@@ -31,7 +31,7 @@ pub struct Merces1NodeServiceConfig {
     pub ws_rpc_url: String,
 
     /// The addresses of the other Merces1 nodes
-    pub node_addrs: Vec<String>,
+    pub node_addrs: Vec<mpc_net::config::Address>,
 
     /// The bind addr of the MPC tcp server
     #[serde(default = "default_mpc_bind_addr")]

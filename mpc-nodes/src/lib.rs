@@ -165,7 +165,7 @@ pub fn mpc_party<N: Network>(
             rep3_states.as_mut_slice().try_into().unwrap(),
             CircomConfig::COMPRESSION,
         )?;
-    let (proof, public_inputs) = proving_key.trace_to_proof(inputs, traces, &nets[0], &nets[1])?;
+    let (proof, public_inputs) = proving_key.trace_to_proof(inputs, traces, &nets[0])?;
     let updated = queue
         .iter()
         .zip(valids.iter())
