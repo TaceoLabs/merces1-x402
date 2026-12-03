@@ -7343,7 +7343,6 @@ dependencies = [
  "ark-bn254",
  "clap",
  "client",
- "config",
  "contract-rs",
  "eyre",
  "humantime",

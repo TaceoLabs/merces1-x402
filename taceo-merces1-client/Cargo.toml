@@ -20,7 +20,6 @@ ark-babyjubjub.workspace = true
 ark-bn254.workspace = true
 clap.workspace = true
 client = { path = "../client", version = "0.1" }
-config = { workspace = true }
 contract-rs = { path = "../contract-rs", version = "0.1" }
 eyre.workspace = true
 groth16-material.workspace = true
