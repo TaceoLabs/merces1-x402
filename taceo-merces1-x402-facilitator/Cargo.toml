@@ -31,4 +31,4 @@ telemetry-batteries = { workspace = true, features = ["metrics-statsd"] }
 tokio = { workspace = true, features = ["macros", "rt-multi-thread"] }
 tower-http = { workspace = true, features = ["cors"] }
 tracing = { workspace = true }
-x402-facilitator-local = { version = "1.4" }
+x402-facilitator-local = { workspace = true }

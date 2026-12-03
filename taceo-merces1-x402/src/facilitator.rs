@@ -132,7 +132,7 @@ impl<P: Provider> V2Eip155ConfidentialFacilitator<P> {
         request: &proto::VerifyRequest,
     ) -> Result<proto::VerifyResponse, Eip155ConfidentialError> {
         tracing::debug!("Received verify request");
-        let request = VerifyRequest::from_proto(request.clone())?;
+        let request = VerifyRequest::try_from(request)?;
         let payload = &request.payment_payload;
         let requirements = &request.payment_requirements;
         let payer = payload.payload.authorization.from;
@@ -156,7 +156,7 @@ impl<P: Provider> V2Eip155ConfidentialFacilitator<P> {
         request: &proto::SettleRequest,
     ) -> Result<proto::SettleResponse, Eip155ConfidentialError> {
         tracing::debug!("Received settle request");
-        let request = SettleRequest::from_proto(request.clone())?;
+        let request = SettleRequest::try_from(request)?;
         let payload = &request.payment_payload;
         let requirements = &request.payment_requirements;
         assert_requirements_match(&payload.accepted, requirements)?;
