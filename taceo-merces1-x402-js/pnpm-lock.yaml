@@ -191,7 +191,7 @@ importers:
     dependencies:
       '@taceo/merces1-client':
         specifier: ^1.0.2
-        version: 1.0.2(bufferutil@4.2.0)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.6.7)
+        version: 1.0.2(typescript@5.9.3)(zod@4.6.7)
       '@types/snarkjs':
         specifier: ^0.7.9
         version: 0.7.9
@@ -200,13 +200,13 @@ importers:
         version: 2.33.0
       '@x402/evm':
         specifier: 2.33.0
-        version: 2.33.0(bufferutil@4.2.0)(typescript@5.9.3)(utf-8-validate@5.0.10)
+        version: 2.33.0(typescript@5.9.3)
       snarkjs:
         specifier: ^0.7.6
         version: 0.7.6
       viem:
         specifier: ^2.58.8
-        version: 2.58.8(bufferutil@4.2.0)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.6.7)
+        version: 2.58.8(typescript@5.9.3)(zod@4.6.7)
     devDependencies:
       '@eslint/js':
         specifier: ^9.39.5
@@ -219,7 +219,7 @@ importers:
         version: 22.20.7
       '@x402/express':
         specifier: 2.33.0
-        version: 2.33.0(bufferutil@4.2.0)(express@4.22.3(supports-color@7.2.0))(typescript@5.9.3)(utf-8-validate@5.0.10)
+        version: 2.33.0(express@4.22.3(supports-color@7.2.0))(typescript@5.9.3)
       '@x402/fetch':
         specifier: 2.33.0
         version: 2.33.0
@@ -473,8 +473,8 @@ packages:
   '@iden3/binfileutils@0.0.12':
     resolution: {integrity: sha512-naAmzuDufRIcoNfQ1d99d7hGHufLA3wZSibtr4dMe6ZeiOPV1KwOZWTJ1YVz4HbaWlpDuzVU72dS4ATQS4PXBQ==}
 
-  '@isaacs/nonrecursive-glob-match@1.1.0':
-    resolution: {integrity: sha512-GPm/Dbvk5RLmhRnxXIa7nTpK0xtl4E0wj0MslsuNiJ1FIROU+2+9lgUC/dgF7Ey4QCWhfEsgxilMRMCdHPfDfw==}
+  '@isaacs/nonrecursive-glob-match@1.1.15':
+    resolution: {integrity: sha512-k5L4bTNYePBv0vodIwXOLYyhJRHKI+V0imNgqVNZSAPf7m7Lsrt+4LwmiPAUAkFeNl/d5/V9c59S/IPSreedNg==}
 
   '@jridgewell/gen-mapping@0.3.13':
     resolution: {integrity: sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA==}
@@ -892,13 +892,9 @@ packages:
   brace-expansion@2.1.8:
     resolution: {integrity: sha512-BnlDzDYQoplTsZSvPi86CNzmbcb07X8ufR8fk1zivaiEJlXJkiq1MQyDCVmlWcsWbj6aWXqHnrwwevbrm/Saig==}
 
-  brace-expansion@5.1.2:
-    resolution: {integrity: sha512-ELhY3JEerIBbhgW+rh0/8glkZAaMqn1x3BAvp3yTULSEGozMK/5PT6WTdBgsdvJqwwmv7MAQNOydfYbvK1Vgfw==}
+  brace-expansion@5.1.6:
+    resolution: {integrity: sha512-5lEFQ+l0ycwynRkc7f9Cny32Pe2tmBvE2G7qtlXR+bFo270j9N0v5pUDuJQDzbzFPwVjEEijs70FMeAnv4bsSw==}
     engines: {node: 20 || >=22}
-
-  bufferutil@4.2.0:
-    resolution: {integrity: sha512-gyy58jET9kst2IGyBKb96a4Y2bPGTHXGyCd0/1eqIV3hr1Sz3VxtA8n7bXh8fLIuE2K6Z0Upax5a5Msx+HU1IQ==}
-    engines: {node: '>=6.14.2'}
 
   bundle-require@5.1.0:
     resolution: {integrity: sha512-3WrrOuZiyaaZPWiEt4G3+IffISVC9HYlWueJEBWED4ZH4aIAC2PnkdnuRrR94M+w6yGWn4AglWtJtBI8YqvgoA==}
@@ -1352,8 +1348,8 @@ packages:
     engines: {node: '>=4'}
     hasBin: true
 
-  minimatch@11.0.10:
-    resolution: {integrity: sha512-L3/cjhQ5E6lft0VCp/2mO3Ic74RnutKy3rz7iGwp/6w1hKcO262g2rbfacFyw6eBig5OdI0nu5PpuA0/WQs9Tw==}
+  minimatch@11.0.31:
+    resolution: {integrity: sha512-0VVQGntbs5RFfnaw6ANgBB/l2Vxwxah4TK+yhXnTkpSpnQiBksd+msHqiZj3qhn3iTwZpFWTXZPfnOQCMTtcfA==}
     engines: {node: 20 || >=22}
 
   minimatch@3.1.5:
@@ -1381,10 +1377,6 @@ packages:
   negotiator@0.6.3:
     resolution: {integrity: sha512-+EUsqGPLsM+j/zdChZjsnX51g4XrHFOIXwfnCVPGlQk/k5giakcKsuxCObBRu6DSm9opw/O6slWbJdghQM4bBg==}
     engines: {node: '>= 0.6'}
-
-  node-gyp-build@4.8.4:
-    resolution: {integrity: sha512-LA4ZjwlnUblHVgq0oBF3Jl/6h/Nvs5fzBLwdEF4nuxnFdsfajde4WfxtJr3CaiH+F6ewcIB/q4jQ4UzPyid+CQ==}
-    hasBin: true
 
   object-assign@4.1.1:
     resolution: {integrity: sha512-rJgTQnkUnH1sFw8yT6VSU3zD3sWmu6sZhIseY8VX+GRu3P6F7Fu+JNDoXfklElbLJSnc3FUQHVe4cU5hj+BcUg==}
@@ -1695,10 +1687,6 @@ packages:
   uri-js@4.4.1:
     resolution: {integrity: sha512-7rKUyy33Q1yc98pQ1DAmLtwX109F7TIfWlW1Ydo8Wl1ii1SeHieeh0HHfPeL2fMXK6z0s8ecKs9frCuLJvndBg==}
 
-  utf-8-validate@5.0.10:
-    resolution: {integrity: sha512-Z6czzLq4u8fPOyx7TU6X3dvUZVvoJmxSQ+IcrlmagKhilxlhZgxPK6C5Jqbkw1IDUmFTM+cz9QDnnLTwDz/2gQ==}
-    engines: {node: '>=6.14.2'}
-
   utils-merge@1.0.1:
     resolution: {integrity: sha512-pMZTvIkT1d+TFGvDOqodOclx0QWkkgi6Tdoa8gC8ffGAAqz9pzPTZWAybbsHHoED/ztMtkv/VoYTYyShUn81hA==}
     engines: {node: '>= 0.4.0'}
@@ -1906,7 +1894,7 @@ snapshots:
       fastfile: 0.0.20
       ffjavascript: 0.3.1
 
-  '@isaacs/nonrecursive-glob-match@1.1.0': {}
+  '@isaacs/nonrecursive-glob-match@1.1.15': {}
 
   '@jridgewell/gen-mapping@0.3.13':
     dependencies:
@@ -2036,20 +2024,20 @@ snapshots:
       '@noble/hashes': 1.8.0
       apg-js: 4.4.0
 
-  '@signinwithethereum/siwe@4.2.1(viem@2.58.8(bufferutil@4.2.0)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.6.7))':
+  '@signinwithethereum/siwe@4.2.1(viem@2.58.8(typescript@5.9.3)(zod@4.6.7))':
     dependencies:
       '@signinwithethereum/siwe-parser': 4.2.1
     optionalDependencies:
-      viem: 2.58.8(bufferutil@4.2.0)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.6.7)
+      viem: 2.58.8(typescript@5.9.3)(zod@4.6.7)
 
-  '@taceo/merces1-client@1.0.2(bufferutil@4.2.0)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.6.7)':
+  '@taceo/merces1-client@1.0.2(typescript@5.9.3)(zod@4.6.7)':
     dependencies:
       '@noble/curves': 2.4.0
       '@noble/hashes': 2.4.0
       '@taceo/poseidon2': 0.2.1
       '@types/snarkjs': 0.7.9
       snarkjs: 0.7.6
-      viem: 2.58.8(bufferutil@4.2.0)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.6.7)
+      viem: 2.58.8(typescript@5.9.3)(zod@4.6.7)
     transitivePeerDependencies:
       - bufferutil
       - mppx
@@ -2178,7 +2166,7 @@ snapshots:
       '@typescript-eslint/types': 8.74.0
       '@typescript-eslint/visitor-keys': 8.74.0
       debug: 4.4.3(supports-color@7.2.0)
-      minimatch: 11.0.10
+      minimatch: 11.0.31
       semver: 7.8.6
       tinyglobby: 0.2.17
       ts-api-utils: 2.5.0(typescript@5.9.3)
@@ -2207,10 +2195,10 @@ snapshots:
     dependencies:
       zod: 4.6.7
 
-  '@x402/evm@2.33.0(bufferutil@4.2.0)(typescript@5.9.3)(utf-8-validate@5.0.10)':
+  '@x402/evm@2.33.0(typescript@5.9.3)':
     dependencies:
       '@x402/core': 2.33.0
-      viem: 2.58.8(bufferutil@4.2.0)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.6.7)
+      viem: 2.58.8(typescript@5.9.3)(zod@4.6.7)
       zod: 4.6.7
     transitivePeerDependencies:
       - bufferutil
@@ -2218,10 +2206,10 @@ snapshots:
       - typescript
       - utf-8-validate
 
-  '@x402/express@2.33.0(bufferutil@4.2.0)(express@4.22.3(supports-color@7.2.0))(typescript@5.9.3)(utf-8-validate@5.0.10)':
+  '@x402/express@2.33.0(express@4.22.3(supports-color@7.2.0))(typescript@5.9.3)':
     dependencies:
       '@x402/core': 2.33.0
-      '@x402/extensions': 2.33.0(bufferutil@4.2.0)(typescript@5.9.3)(utf-8-validate@5.0.10)
+      '@x402/extensions': 2.33.0(typescript@5.9.3)
       express: 4.22.3(supports-color@7.2.0)
     transitivePeerDependencies:
       - bufferutil
@@ -2230,16 +2218,16 @@ snapshots:
       - typescript
       - utf-8-validate
 
-  '@x402/extensions@2.33.0(bufferutil@4.2.0)(typescript@5.9.3)(utf-8-validate@5.0.10)':
+  '@x402/extensions@2.33.0(typescript@5.9.3)':
     dependencies:
       '@noble/curves': 1.9.7
       '@scure/base': 1.2.6
-      '@signinwithethereum/siwe': 4.2.1(viem@2.58.8(bufferutil@4.2.0)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.6.7))
+      '@signinwithethereum/siwe': 4.2.1(viem@2.58.8(typescript@5.9.3)(zod@4.6.7))
       '@x402/core': 2.33.0
       ajv: 8.20.0
       jose: 5.10.0
       tweetnacl: 1.0.3
-      viem: 2.58.8(bufferutil@4.2.0)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.6.7)
+      viem: 2.58.8(typescript@5.9.3)(zod@4.6.7)
       zod: 4.6.7
     transitivePeerDependencies:
       - bufferutil
@@ -2337,14 +2325,9 @@ snapshots:
     dependencies:
       balanced-match: 1.0.2
 
-  brace-expansion@5.1.2:
+  brace-expansion@5.1.6:
     dependencies:
       balanced-match: 4.0.4
-
-  bufferutil@4.2.0:
-    dependencies:
-      node-gyp-build: 4.8.4
-    optional: true
 
   bundle-require@5.1.0(esbuild@0.28.2):
     dependencies:
@@ -2739,9 +2722,9 @@ snapshots:
 
   isexe@2.0.0: {}
 
-  isows@1.0.7(ws@8.23.1(bufferutil@4.2.0)(utf-8-validate@5.0.10)):
+  isows@1.0.7(ws@8.23.1):
     dependencies:
-      ws: 8.23.1(bufferutil@4.2.0)(utf-8-validate@5.0.10)
+      ws: 8.23.1
 
   jake@10.9.4:
     dependencies:
@@ -2808,10 +2791,10 @@ snapshots:
 
   mime@1.6.0: {}
 
-  minimatch@11.0.10:
+  minimatch@11.0.31:
     dependencies:
-      '@isaacs/nonrecursive-glob-match': 1.1.0
-      brace-expansion: 5.1.2
+      '@isaacs/nonrecursive-glob-match': 1.1.15
+      brace-expansion: 5.1.6
 
   minimatch@3.1.5:
     dependencies:
@@ -2841,9 +2824,6 @@ snapshots:
   natural-compare@1.4.0: {}
 
   negotiator@0.6.3: {}
-
-  node-gyp-build@4.8.4:
-    optional: true
 
   object-assign@4.1.1: {}
 
@@ -3186,25 +3166,20 @@ snapshots:
     dependencies:
       punycode: 2.3.1
 
-  utf-8-validate@5.0.10:
-    dependencies:
-      node-gyp-build: 4.8.4
-    optional: true
-
   utils-merge@1.0.1: {}
 
   vary@1.1.2: {}
 
-  viem@2.58.8(bufferutil@4.2.0)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.6.7):
+  viem@2.58.8(typescript@5.9.3)(zod@4.6.7):
     dependencies:
       '@noble/curves': 1.9.1
       '@noble/hashes': 1.8.0
       '@scure/bip32': 1.7.0
       '@scure/bip39': 1.6.0
       abitype: 1.2.3(typescript@5.9.3)(zod@4.6.7)
-      isows: 1.0.7(ws@8.23.1(bufferutil@4.2.0)(utf-8-validate@5.0.10))
+      isows: 1.0.7(ws@8.23.1)
       ox: 0.14.67(typescript@5.9.3)(zod@4.6.7)
-      ws: 8.23.1(bufferutil@4.2.0)(utf-8-validate@5.0.10)
+      ws: 8.23.1
     optionalDependencies:
       typescript: 5.9.3
     transitivePeerDependencies:
@@ -3226,10 +3201,7 @@ snapshots:
 
   word-wrap@1.2.5: {}
 
-  ws@8.23.1(bufferutil@4.2.0)(utf-8-validate@5.0.10):
-    optionalDependencies:
-      bufferutil: 4.2.0
-      utf-8-validate: 5.0.10
+  ws@8.23.1: {}
 
   yocto-queue@0.1.0: {}
 
